@@ -1,2 +1,2 @@
 # site-web-avec-jb
-Go faire le site web le plus stylé de la Terre
+Go faire un site web de cantine, ce site affichera le menu de la cantine chaque semaine, il sera possible de créer, de modifier, de supprimer un menu !
